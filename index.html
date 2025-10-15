@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preeti Tavag | Portfolio</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #0d0d0d;
+    color: #fff;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #0d0d0d;
+  }
+
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff3366;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+  }
+
+  nav ul li {
+    margin: 0 15px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+  }
+
+  nav ul li a:hover {
+    color: #ff3366;
+  }
+
+  
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 100px;
+  }
+
+  .text {
+    max-width: 600px;
+  }
+
+  .text h2 {
+    font-size: 20px;
+    color: #bbb;
+  }
+
+  .text h1 {
+    font-size: 48px;
+    color: #fff;
+  }
+
+  .text h1 span {
+    color: #ff3366;
+  }
+
+  .text h3 {
+    font-size: 24px;
+    color: #ff3366;
+    margin-bottom: 20px;
+  }
+
+  .text p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #ccc;
+  }
+
+  .buttons a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff3366;
+    padding: 10px 18px;
+    border-radius: 5px;
+    margin-right: 10px;
+  }
+
+  .buttons a:hover {
+    background-color: #e62e5c;
+  }
+
+  .image {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #ff3366;
+  }
+
+  .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+  }
+
+  @media(max-width:900px){
+    .container{
+      flex-direction: column;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .image{margin-top: 30px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Preeti Tavag</div>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  
+</header>
+<section class="container">
+  <!-- your intro, buttons, and image here -->
+</section>
+
+
+
+<section class="container">
+  <div class="text">
+    <h2>Hello, I'm</h2>
+    <h1>Preeti <span>Tavag</span></h1>
+    <h3>MCA Student & Aspiring Software Developer</h3>
+    <p>
+      Hii, I am Preeti Accompanied by a Master's degree in computer Application.Skilled in Python,MS Excel, and Power BI Dashboard.
+       I'm honing my skills in software development with a focus on front-end technologies
+    </p>
+    <div class="buttons">
+      <a href="Preeti Tavag resume.docx">Download Resume</a>
+      <a href="#contact" style="background: transparent; border: 1px solid #ff3366;">Contact Me</a>
+    </div>
+  </div>
+
+
+  <div class="image">
+    <img src="logo" alt="Preeti Tavag">
+  </div>
+</section>
+<section id="projects" style="padding:80px 100px; background-color:#111; text-align:center;">
+  <h2 style="color:#ff3366; font-size:32px; margin-bottom:20px;">My Projects</h2>
+  <p style="color:#ccc; max-width:600px; margin:0 auto 40px;">
+    Here are a few projects I’ve worked on during my MCA and BCA course and personal learning.
+  </p>
+
+  <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:20px;">
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:280px;">
+      <h3 style="color:#fff;">Inventory Analysis Dashboard</h3>
+      <p style="color:#bbb;">Developed an interactive Inventory Analysis Dashboard using Power BI,SQL,Tableau,Python.
+        This dashboard provides real-time insights into Inventory levels,tracking, and forecasting,enabling data-driven decisions to optimize stock management and reduce costs</p>
+    </div>
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:280px;">
+      <h3 style="color:#fff;">Portfolio Website</h3>
+      <p style="color:#bbb;">My personal responsive portfolio built with HTML and CSS.</p>
+    </div>
+  </div>
+</section>
+<section id="contact" style="padding:60px 100px; background-color:#0d0d0d; text-align:center;">
+  <h2 style="color:#ff3366; font-size:32px; margin-bottom:20px;">Contact Me</h2>
+  <p style="color:#ccc; margin-bottom:10px;">📧 Email: <a href="mailto:preetitavag@gmail.com" style="color:#ff3366; text-decoration:none;">preeti.tavag@gmail.com</a></p>
+  <p style="color:#ccc; margin-bottom:10px;">📞 Phone: <span style="color:#ff3366;">+91 6362277326</span></p>
+  <p style="color:#ccc;">🌐 LinkedIn: <a href="#" style="color:#ff3366; text-decoration:none;">linkedin.com/in/preeti-tavag</a></p>
+</section>
+<section id="skills" style="padding:80px 100px; background-color:#111; text-align:center;">
+  <h2 style="color:#ff3366; font-size:32px; margin-bottom:20px;">My Skills</h2>
+  <p style="color:#ccc; margin-bottom:40px;">Here are some of the technologies and tools I work with:</p>
+
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:30px;">
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:180px;">
+      <h3 style="color:#fff;">HTML</h3>
+      <p style="color:#bbb;">Advanced</p>
+    </div>
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:180px;">
+      <h3 style="color:#fff;">CSS</h3>
+      <p style="color:#bbb;">Advanced</p>
+    </div>
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:180px;">
+      <h3 style="color:#fff;">JavaScript</h3>
+      <p style="color:#bbb;">Intermediate</p>
+    </div>
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:180px;">
+      <h3 style="color:#fff;">PHP</h3>
+      <p style="color:#bbb;">Intermediate</p>
+    </div>
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:180px;">
+      <h3 style="color:#fff;">MySQL</h3>
+      <p style="color:#bbb;">Intermediate</p>
+    </div>
+  </div>
+</section>
+<section id="about">
+  <div class="about-container">
+    <h2 style="color:#ff3366; font-size:32px; margin-bottom:20px;">About Me</h2>
+    <p>Hello! I'm <strong>Preeti Tavag</strong>, currently pursuing my <strong>MCA</strong>. 
+    I am passionate about web development and creating user-friendly websites. 
+    I enjoy learning new technologies and applying them in my projects to solve real-world problems. 
+    My goal is to build interactive and responsive web applications that make a difference.</p>
+    
+    <p>Skills I focus on include HTML, CSS, JavaScript, and basic PHP & MySQL. 
+    I love exploring design concepts and improving my coding abilities with every project.</p>
+  </div>
+</section>
+<footer>
+  © 2025 Preeti Tavag — All Rights Reserved
+</footer>
+
+</body>
+</html>
